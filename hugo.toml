@@ -1,3 +1,12 @@
-baseURL = 'https://example.org/'
-languageCode = 'en-us'
-title = 'My New Hugo Site'
+baseURL = "https://nanosava.com/"
+languageCode = "en-us"
+title = "nanosava"
+theme = "hugo-theme-console"
+
+[permalinks]
+  essays = "/essays/:slug/"
+
+[params]
+  description = "Just a hacker."
+  # optional: if the theme exposes a 'prompt' param, you can try:
+  # prompt = "[nano@sava ~]#"
