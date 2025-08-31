@@ -1,0 +1,28 @@
+:root{
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+          "Liberation Mono", "Courier New", monospace;
+}
+
+/* overall rhythm */
+html { font-size: 18px; }
+body {
+  font-family: var(--mono);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  line-height: 1.65;
+  letter-spacing: 0.003em;
+  margin: 0;
+}
+
+/* headings + lists feel */
+h1,h2,h3,h4,h5,h6 { font-weight: 600; letter-spacing: -0.01em; margin-top: 1.2rem; }
+p, li { margin: 0 0 0.9rem; }
+
+/* code stays mono (explicit) */
+code, pre, kbd, samp { font-family: var(--mono); }
+
+/* optional: prompt and list styling if you’re using the dir-list UI */
+.prompt { opacity:.9; margin: 0 0 1rem; white-space: pre; }
+.dir-list { list-style: none; padding-left: 0; }
+.dir-list li { margin: .25rem 0; }
+.dir-list .date { opacity:.7; margin-right: .6rem; }

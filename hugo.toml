@@ -8,5 +8,7 @@ theme = "hugo-theme-console"
 
 [params]
   description = "Just a hacker."
-  # optional: if the theme exposes a 'prompt' param, you can try:
-  # prompt = "[nano@sava ~]#"
+
+[[params.navlinks]]
+  name = "Essays"
+  url = "/essays/"

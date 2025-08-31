@@ -1,0 +1,11 @@
+{{ define "main" }}
+<pre class="prompt">[nano@sava ~]# ls ./essays</pre>
+<ul class="dir-list">
+  {{ range .Pages.ByDate.Reverse }}
+    <li>
+      <span class="date">{{ .Date.Format "2006-01-02" }}</span>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    </li>
+  {{ end }}
+</ul>
+{{ end }}
